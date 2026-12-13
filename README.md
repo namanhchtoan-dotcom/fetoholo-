@@ -17,3 +17,5 @@ Người đăng ký đầu tiên tự thành admin (xóa được mọi ca). D�
 ## CHƯA LÀM (cố ý)
 Ẩn danh dữ liệu, duyệt ca, xác minh bác sĩ, giới hạn tần suất, HTTPS.
 Vì vậy KHÔNG đưa dữ liệu bệnh nhân thật lên và KHÔNG mở ra internet công khai.
+
+# please dont be so rude w me Im just a newbie :D w the help of Claude
