@@ -1,21 +1,35 @@
-# FetoHolo server (bản thử)
+# FetoHolo
 
-## Chạy
-1. Cài Python 3.10+ rồi: `pip install -r requirements.txt`
-2. `uvicorn server:app --reload`
-3. Mở http://localhost:8000
+Trình xem 3D thai nhi dạng hologram, mã nguồn mở, dành cho bác sĩ và sinh viên y học, dạy và học về sự phát triển của thai nhi theo tuần.
 
-Người đăng ký đầu tiên tự thành admin (xóa được mọi ca). Dữ liệu nằm trong `fetoholo.db` và thư mục `uploads/`.
 
-## API
-- POST /api/register, /api/login  -> {token, name}
-- GET /api/cases   (ai cũng xem được)
-- POST /api/cases  (cần đăng nhập; form: title, week 8-40, note, model .glb/.stl/.obj tối đa 30MB)
-- GET /api/cases/{id}/model
-- DELETE /api/cases/{id}  (tác giả hoặc admin)
 
-## CHƯA LÀM (cố ý)
-Ẩn danh dữ liệu, duyệt ca, xác minh bác sĩ, giới hạn tần suất, HTTPS.
-Vì vậy KHÔNG đưa dữ liệu bệnh nhân thật lên và KHÔNG mở ra internet công khai.
+## Tính năng
+- Xem mô hình thai nhi 3D từ tuần 8 đến tuần 40, xoay và phóng to như PyMOL
+- Kéo thanh tuần thai để xem kích thước, cân nặng, nhịp tim thai tham khảo
+- Bật/tắt từng lớp: da, xương, tim, dây rốn
+- Hai chế độ hiển thị: màu da thật hoặc hologram
+- Tải mô hình 3D dựng từ siêu âm (.glb, .stl, .obj), xử lý ngay trên máy người dùng
+- Đăng và xem ca lâm sàng, kèm mô hình 3D
 
-# please dont be so rude w me Im just a newbie :D w the help of Claude
+## Trạng thái dự án
+Đang phát triển, **chưa dùng cho dữ liệu bệnh nhân thật**.
+Mô hình hiện tại chỉ mang tính minh họa, số liệu là xấp xỉ trung bình quần thể, **không dùng để chẩn đoán**.
+
+## Chạy thử trên máy
+```
+pip install -r requirements.txt
+uvicorn server:app --reload
+```
+Mở http://localhost:8000. Người đăng ký đầu tiên tự thành admin.
+
+## Chưa làm
+Ẩn danh dữ liệu, duyệt ca lâm sàng, xác minh bác sĩ, giới hạn spam, HTTPS.
+
+## Đóng góp
+Bác sĩ, sinh viên y, họa sĩ 3D và lập trình viên đều được hoan nghênh. Mở Issue hoặc gửi Pull Request.
+
+## Giấy phép
+Xem file LICENSE.
+
+## Maybe one day you and me can help every children in the world 
